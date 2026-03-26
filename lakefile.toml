@@ -1,0 +1,12 @@
+name = "turboquant"
+version = "0.1.0"
+defaultTargets = ["TurboQuant", "turboquant-example"]
+
+[[lean_lib]]
+name = "TurboQuant"
+srcDir = "lean4"
+roots = ["TurboQuant", "TurboQuantReference", "TurboQuantFFI", "TurboQuantExample"]
+
+[[lean_exe]]
+name = "turboquant-example"
+root = "Main"
